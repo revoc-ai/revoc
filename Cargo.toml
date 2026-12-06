@@ -41,7 +41,7 @@ tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
 tracing-opentelemetry = "0.27"
 opentelemetry = { version = "0.26", features = ["metrics"] }
-opentelemetry_sdk = { version = "0.26", features = ["rt-tokio", "metrics"] }
+opentelemetry_sdk = { version = "0.32", features = ["rt-tokio", "metrics"] }
 opentelemetry-otlp = { version = "0.26", features = ["grpc-tonic", "metrics"] }
 opentelemetry-semantic-conventions = "0.26"
 dashmap = "6.1"
@@ -82,7 +82,7 @@ unicode-normalization = "0.1"
 regex = "1.10"
 fancy-regex = "0.13"
 config = { version = "0.14", features = ["toml", "yaml"] }
-jsonwebtoken = "9.3"
+jsonwebtoken = "10.3"
 prometheus = { version = "0.14", features = ["process"] }
 futures = "0.3"
 async-trait = "0.1"
